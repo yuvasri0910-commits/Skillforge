@@ -1,0 +1,22 @@
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+/* .navbar {
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+} */
+.card {
+    transition:.3s;
+}
+
+#about {
+    background: linear-gradient(135deg,#ffffff 0%,#f5f9ff 100%);
+}
+
+input::placeholder,
+textarea::placeholder {
+    font-size: 14px;
+}

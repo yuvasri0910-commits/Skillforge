@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Skillforge</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    </head>
+    <body>
+
+        <nav class="navbar sticky-top navbar-expand-lg px-4 py-2 bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"><img src="imgs/ChatGPT Image Jul 9, 2026, 10_51_11 PM.png" alt="Skillforge" style="height: 55px;"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ">
+          <li class="nav-item">
+            <a class="nav-link active fw-bold text-primary" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold text-primary" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold text-primary" href="skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="login.html" class="nav-link fw-bold text-primary">Login</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2 text-primary" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-primary rounded-3" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  
+  <div id="hero" class="container-fluid bg-primary p-5" style="width: 100%;height: 400px;align-content: center;justify-items: center;" >
+            <h2 class="text-light h1 mb-2">Master In-Demand Skills</h2>
+            <p class="h5 my-4 text-light">Discover industry-relevant skills, build real-world projects, and prepare for a successful career.</p>
+            <div class="d-flex m-4">
+                <button class="btn btn-light btn-lg text-dark fw-bold px-4 py-2 d-block mx-4 mt-4">Explore Skills <i class="bi bi-arrow-down"></i></button>
+                <button class="btn btn-lg btn-outline-light fw-bold px-3 py-2 d-block mx-2 mt-4">Browse Categories</button>
+            </div>
+        </div>
+
+        <div id="browse" class="container-fluid px-4 py-4">
+              <div id="inpopular" class="container-xxl">
+                  <div class="innerclass py-4 mx-4">
+                      <h5 class="h1 fw-bold">Browse Skills by <span class="text-primary">Category</span></h5>
+                      <p class="h5 text-secondary">Explore the most in-demand skills and technologies that can help you build a successful career.</p>
+                  </div>
+                  <div class="row g-4 mx-4 px-4">
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mt-2 mb-0"><i class="bi bi-code-slash text-primary"></i> Web Developing</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mx-2 mb-3">Learn to build modern, responsive, and interactive websites using the latest web technologies.</p>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mt-2 mb-0"><i class="bi bi-filetype-java text-primary"></i> Java</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mx-2 mb-3">Master Java programming and build powerful applications with object-oriented concepts.</p>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mt-2 mb-0"><i class="bi bi-database text-primary"></i> SQL & Databases</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6  mx-2 mb-3">Learn database design, SQL queries, and data management for real-world applications.</p>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mb-0 mt-2"><i class="bi bi-palette text-primary"></i> UI/UX Design</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mx-2 mb-3">Create visually appealing and user-friendly interfaces with modern design principles.</p>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mb-0 mt-2"><i class="bi bi-bar-chart-line text-primary"></i> Data Analytics</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6  mx-2 mb-3">Analyze data, discover insights, and make informed decisions using analytical tools.</p>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mb-0 mt-2"><i class="bi bi-cloud text-primary"></i> Cloud Computing</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mx-2 mb-3">Understand cloud platforms, deployment, and scalable infrastructure for modern applications.</p>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mb-0 mt-2"><i class="bi bi-cpu text-primary"></i> AI & Machine Learning</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mx-2 mb-3">Explore artificial intelligence concepts and build intelligent, data-driven solutions.</p>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mb-0 mt-2"><i class="bi bi-phone text-primary"></i> Mobile Development</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mx-2 mb-3">Develop mobile applications for Android and cross-platform devices using modern frameworks.</p>
+                          </div>
+                      </div>
+                      </div>
+                  </div>
+                </div> 
+        
+            <div id="Explore" class="container-fluid p-4 mt-5 bg-body-tertiary">
+            <div id="inskills" class="m-0"> 
+              <div class="row px-4 m-0">
+                <div class="col flex-grow-1 col-xl-3 col-lg-12 col-md-12 col-sm-12 col-xs-12 pt-5">
+                    <h1 class="h2 my-5">Explore Learning <span class="text-primary">Categories</span></h1>
+                    <h4 class="h5 m-5 text-secondary">Discover industry-focused learning paths designed to help you build practical skills and advance your career.</h4>
+                </div>
+                
+                <div class="col rounded-4 my-4 col-xl-7 col-lg-0 col-md-0 col-sm-0 col-xs-0 p-0">
+                    <div class="row g-4 mb-4">
+                      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mt-2 mb-0">Java Development</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mt-1">Master Core Java, OOP, JDBC, Servlets and backend development through hands-on practice.</p>
+                              <a href="java-full-stack.html" class="btn card-link text-primary mb-2 fw-bold d-block mx-auto mt-auto">Explore <i class="bi bi-arrow-right"></i></a>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mt-2 mb-0">Web Development</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mt-1">Learn HTML, CSS, Bootstrap, JavaScript and modern frameworks to build responsive websites.</p>
+                              <a href="#" class="card-link btn text-primary fw-bold mb-2 mt-auto d-block mx-auto">Explore <i class="bi bi-arrow-right"></i></a>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mt-2 mb-0">UI/UX Design</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mt-1">Design beautiful and user-friendly interfaces using Figma, wireframing and prototyping techniques.</p>
+                              <a href="#" class="card-link btn text-primary mb-2 mt-auto fw-bold d-block mx-auto">Explore <i class="bi bi-arrow-right"></i></a>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mb-0 mt-2">Data Analytics</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mt-1">Learn Excel, SQL, Power BI and Python to analyze data and generate valuable business insights.</p>
+                              <a href="#" class="card-link btn text-primary mb-2 mt-auto mb-2 fw-bold d-block mx-auto">Explore <i class="bi bi-arrow-right"></i></a>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mb-0 mt-2">Cloud Computing</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mt-1">Understand cloud fundamentals, deployment, storage and services with platforms like AWS.</p>
+                              <a href="#" class="card-link btn text-primary mb-2 fw-bold mt-auto d-block mx-auto">Explore <i class="bi bi-arrow-right"></i></a>
+                          </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-4 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <h5 class="card-title h5 mb-0 mt-2">AI & Machine Learning</h5>
+                              <h6 class="card-subtitle text-primary h2">——</h6>
+                              <p class="card-text text-secondary h6 mt-1">Explore Python, machine learning concepts and AI tools to build intelligent applications.</p>
+                              <a href="#" class="card-link text-primary btn mb-2 fw-bold d-block mt-auto mx-auto">Explore <i class="bi bi-arrow-right"></i></a>
+                          </div>
+                      </div>
+                      </div>
+                </div>
+              </div>
+            </div>
+        </div> 
+
+        <div id="tools" class="container-fluid px-4 py-4 mb-5">
+              <div id="inpopular" class="container-xxl">
+                  <div class="innerclass py-4 mx-4">
+                        <h5 class="h1 fw-bold"><span class="text-primary">Tools</span> You'll Use</h5>
+                        <p class="h5 text-secondary">Learn with industry-standard tools used by developers, designers, and IT professionals to build real-world projects.</p>
+                  </div>
+                  <div class="row g-4 mb-4 px-5">
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                        <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                           <img src="imgs/vs code.png" class="h-50 w-100" alt="">
+                            <h5 class="text-primary px-2 mt-3">Visual Studio Code</h5>
+                            <p class="text-secondary px-2">The most popular code editor for writing, editing, and debugging web and software applications.</p> 
+                        </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <img src="imgs/git.jpg" class="h-50 w-100" alt="">
+                            <h5 class="text-primary px-2 mt-3">Git</h5>
+                            <p class="text-secondary px-2">Track code changes, manage versions, and collaborate efficiently with industry-standard version control.</p> 
+                        </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <img src="imgs/github.jpg" class="h-50 w-100" alt="">
+                            <h5 class="text-primary px-2 mt-3">GitHub</h5>
+                            <p class="text-secondary px-2">Host projects, manage repositories, and collaborate with developers using GitHub.</p> 
+                        </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                               <img src="imgs/mysql logo.png" class="h-50 w-100" alt="">
+                            <h5 class="text-primary px-2 mt-3">MySQL</h5>
+                            <p class="text-secondary px-2">Design, store, and manage relational databases using SQL queries and database management tools.</p> 
+                        </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <img src="imgs/eclipse.png" class="h-50 w-100" alt="">
+                            <h5 class="text-primary px-2 mt-3">Eclipse IDE</h5>
+                            <p class="text-secondary px-2">Develop, test, and debug Java applications using the Eclipse integrated development environment.</p> 
+                        </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                             <img src="imgs/intellij-idea.jpg" class="h-50 w-100" alt="">
+                            <h5 class="text-primary px-2 mt-3">IntelliJ IDEA</h5>
+                            <p class="text-secondary px-2">Build professional Java applications with advanced coding assistance and productivity features.</p> 
+                        </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                               <img src="imgs/figma logo.png" class="h-50 w-100" alt="">
+                            <h5 class="text-primary px-2 mt-3">Figma</h5>
+                            <p class="text-secondary px-2">Create wireframes, UI designs, and interactive prototypes for modern web and mobile applications.</p> 
+                        </div>
+                      </div>
+                      <div class="col-12 col-sm-6 col-lg-3 d-flex">
+                          <div class="card h-100 w-100 p-2 bg-body-tertiary">
+                              <img src="imgs/postman.png" class="h-50 w-100" alt="">
+                            <h5 class="text-primary px-2 mt-3">Postman</h5>
+                            <p class="text-secondary px-2">Test REST APIs, send HTTP requests, and validate backend services during application development.</p> 
+                        </div>
+                      </div>
+                      </div>
+                  </div>
+                </div>
+
+                <div id="cta" class="container-fluid bg-primary p-4" style="width: 100%;height: 500px;align-content: center;justify-items: center;" >
+            <h2 class="text-light">Ready to build Your Future?</h2>
+            <p class=" h5 text-light">Join SkillForge today and start learning in-demand skills, build real-world projects, and discover freelance opportunities.</p>
+            <div class="d-flex">
+                <button class="btn btn-light text-primary fw-bold px-4 py-2 d-block mx-4 mt-4">Get Started Now</button>
+                <button id="cta-btn" class="btn btn-outline-light fw-bold px-3 py-2 d-block mx-2 mt-4">Explore Projects  <i class="bi bi-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <div id="footer" class="container-fluid p-2 bg-dark">
+            <div class="row">
+                <div class="col col-xl-5 col-lg-4  col-md-12 p-5">
+                   <img src="imgs/ChatGPT Image Jul 10, 2026, 03_29_12 PM.png" alt="Skillforge" style="height: 55px;">
+                   <pre class="my-4 text-light">Learn new skills, build real-world projects,
+connect with opportunities and 
+forge your future.</pre>
+                    <div class="icons text-light">
+                        <a href="#"><i class="bi bi-github text-light m-2"></i></a>
+                        <a href="#"><i class="bi bi-linkedin text-light m-2"></i></a>
+                        <a href="#"><i class="bi bi-instagram text-light m-2"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x text-light m-2"></i></a>
+                    </div>
+                </div>
+                <div class="col col-xl-2 col-lg-3 col-md-4 p-5">
+                    <h5 class="text-light">QUICK LINKS</h5>
+                    <ul class="list-group">
+                        <li class=""><a href="#" class="text-decoration-none">Home</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Skills</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Freelancer</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Projects</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">About</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col col-xl-2 col-lg-3 col-md-4 p-5">
+                    <h5 class="text-light">RESOURCES</h5>
+                    <ul class="list-group">
+                        <li class=""><a href="#" class="text-decoration-none">Learning Paths</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Blog</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Certificates</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Career Guides</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Community</a></li>
+                    </ul>
+                </div>
+                <div class="col col-xl-2 col-lg-2 col-md-4 p-5">
+                    <h5 class="text-light">SUPPORT</h5>
+                    <ul class="list-group ">
+                        <li class=""><a href="#" class="text-decoration-none">Contact Us</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">FAQ</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Privacy Policy</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div id="copyrights" class="container-fluid d-flex">
+                <p class="ps-4 d-block mx-auto text-light">@ 2026 Skill<span class="text-primary">Forge</span>. All rights reserved.</p>
+            </div>
+        </div>
+
+    </body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>

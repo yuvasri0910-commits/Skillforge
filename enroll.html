@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Skillforge</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    </head>
+    <body>
+        <nav class="navbar sticky-top navbar-expand-lg px-4 py-2 bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"><img src="imgs/ChatGPT Image Jul 9, 2026, 10_51_11 PM.png" alt="Skillforge" style="height: 55px;"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ">
+          <li class="nav-item">
+            <a class="nav-link active fw-bold text-primary" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold text-primary" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-bold text-primary" href="skills.html">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="login.html" class="nav-link fw-bold text-primary">Login</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2 text-primary" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-primary rounded-3" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <h2 class="text-dark m-0 mt-4 ms-5">Enrollment Form</h2>
+  <h6 class="card-subtitle m-0 mx-5 text-primary h2">——</h6>
+
+  <div id="form" class="container-fluid p-4 mb-5">
+            <div class="m-0"> 
+              <div class="row px-4">
+                <div class="col col-xl-6 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-4">
+                    <h4 class="text-dark"><i class="bi bi-person-fill text-primary me-2"></i>Personal Information</h4>
+                    <div class="row mt-4">
+                    <div class="col">
+                        <label for="fname" class="h6">First Name<span class="text-danger">  *</span></label>
+                        <input id="fname" type="text" class="form-control" placeholder="Enter your first name" aria-label="First name">
+                    </div>
+                    <div class="col mx-5">
+                        <label for="lname" class="h6">Last Name<span class="text-danger">  *</span></label>
+                        <input id="lname" type="text" class="form-control" placeholder="Enter your last name" aria-label="Last name">
+                    </div>
+                    </div>
+                    <div class="row mt-4">
+                    <div class="col">
+                        <label class="form-label h6">Gender <span class="text-danger">*</span></label>
+
+                    <div class="d-flex gap-4">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="gender" id="male">
+                            <label class="form-check-label" for="male">Male</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="gender" id="female">
+                            <label class="form-check-label" for="female">Female</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="gender" id="other">
+                            <label class="form-check-label" for="other">Other</label>
+                        </div>
+                    </div>
+                </div>
+                    <div class="col mx-5">
+                        <label for="dob" class="h6">Date of Birth<span class="text-danger">  *</span></label>
+                        <input id="dob" type="date" class="form-control text-secondary" aria-label="date of birth"  style="font-size: 14px;">
+                    </div>
+                    </div>
+                    
+                </div>
+                
+                <div class="col col-xl-6 col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <h4 class="text-dark"><i class="bi bi-mortarboard-fill text-primary me-2"></i>Educational Details</h4>
+                    <div class="row mt-4">
+                    <div class="col">
+                        <label for="fname" class="h6">Highest Qualification<span class="text-danger">  *</span></label>
+                        <select class="form-select text-secondary" id="qualification" required  style="font-size: 14px;">
+                            <option value="" selected disabled>Select qualification</option>
+                            <option value="10th">10th</option>
+                            <option value="12th">12th</option>
+                            <option value="Diploma">Diploma</option>
+                            <option value="UG">UG Degree</option>
+                            <option value="PG">PG Degree</option>
+                            <option value="PhD">PhD</option>
+                        </select>
+                    </div>
+                    <div class="col mx-5">
+                        <label for="college" class="h6">College / University<span class="text-danger">  *</span></label>
+                        <input id="college" type="text" class="form-control" placeholder="Enter your college/university" aria-label="college/university">
+                    </div>
+                    </div>
+                    <div class="row mt-4">
+                    <div class="col">
+                        <label for="graduation" class="h6">Graduation Year<span class="text-danger">  *</span></label>
+                        <select class="form-select text-secondary" id="graduationYear" required style="font-size: 14px;">
+                            <option value="" selected disabled>Select Graduation Year</option>
+                            <option>2022</option>
+                            <option>2023</option>
+                            <option>2024</option>
+                            <option>2025</option>
+                            <option>2026</option>
+                            <option>2027</option>
+                        </select>
+                    </div>
+                    <div class="col mx-5">
+                        <label for="percentage" class="h6">Percentage / CGPA<span class="text-danger">  *</span></label>
+                        <input id="percentage" type="number" class="form-control" placeholder="Percentage or CGPA " aria-label="date of birth">
+                    </div>
+                    </div>
+                </div>
+              </div>
+
+
+              <div class="row px-4 mt-4 mb-3">
+                <div class="col col-xl-6 col-lg-12 col-md-12 col-sm-12 col-xs-12 mb-4">
+                    <h4 class="text-dark"><i class="bi bi-tv-fill text-primary me-2"></i>Course Information</h4>
+                    <div class="row mt-4">
+                    <div class="col">
+                        <label for="cname" class="h6">Course Name<span class="text-danger">  *</span></label>
+                        <input id="cname" type="text" class="form-control" placeholder="Enter your first name" aria-label="First name">
+                    </div>
+                    <div class="col mx-5">
+                        <label for="batch" class="h6">Preferred Batch<span class="text-danger">  *</span></label>
+                        <select class="form-select text-secondary" id="batch" required  style="font-size: 14px;">
+                            <option value="" selected disabled>Select Batch</option>
+                            <option value="10th">Morning</option>
+                            <option value="12th">Evening</option>
+                            <option value="Diploma">Weekend</option>
+                        </select>
+                    </div>
+                    </div>
+                    <div class="row mt-4">
+                        <div class="col">
+                            <label class="form-label my-3 h6">Do you have any Programming Experience? <span class="text-danger">*</span></label>
+
+                    <div class="d-flex gap-5">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="gender" id="female">
+                            <label class="form-check-label" for="female">Yes</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="gender" id="other">
+                            <label class="form-check-label" for="other">No</label>
+                        </div>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col col-xl-6 col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <h4 class="text-dark"><i class="bi bi-geo-alt-fill text-primary me-2"></i>Contact Details</h4>
+                    <div class="row mt-4">
+                    <div class="col">
+                        <label for="mnumber" class="h6">Mobile Number<span class="text-danger">  *</span></label>
+                        <input id="mnumber" type="tel" maxlength="10" pattern="[0-9]{10}" class="form-control" placeholder="Enter your mobile number" aria-label="Mobile Number">
+                    </div>
+                    <div class="col mx-5">
+                        <label for="email" class="h6">Email Addrress<span class="text-danger">  *</span></label>
+                        <input id="email" type="email" class="form-control text-secondary" aria-label="email" placeholder="Enter your email address" style="font-size: 14px;">
+                    </div>
+                    </div>
+                    <div class="row mt-4">
+                    <div class="col">
+                        <label for="city" class="h6">City<span class="text-danger">  *</span></label>
+                        <input id="city" type="text" class="form-control" placeholder="Enter your city" aria-label="city">
+                    </div>
+                    <div class="col mx-5">
+                        <label for="state" class="h6">State<span class="text-danger">  *</span></label>
+                        <input id="state" type="text" class="form-control" placeholder="Enter your State" aria-label="state">
+                    </div>
+                    </div>
+                    
+                </div>
+              </div>
+              
+                      <button class="btn btn-primary btn-lg fw-bold d-block mx-auto px-4 py-2">Enroll Now <i class="bi bi-send mx-2"></i></button>  
+                      <p class="text-secondary text-center my-2" style="font-size: 14px;"><i class="bi bi-person-lock mx-2" style="font-size: 18px;"></i>Your information is safe with us. We will never share your data.</p>                  
+            </div>
+        </div>
+         <div id="footer" class="container-fluid p-2 bg-dark">
+            <div class="row">
+                <div class="col col-xl-5 col-lg-4  col-md-12 p-5">
+                   <img src="imgs/ChatGPT Image Jul 10, 2026, 03_29_12 PM.png" alt="Skillforge" style="height: 55px;">
+                   <pre class="my-4 text-light">Learn new skills, build real-world projects,
+connect with opportunities and 
+forge your future.</pre>
+                    <div class="icons text-light">
+                        <a href="#"><i class="bi bi-github text-light m-2"></i></a>
+                        <a href="#"><i class="bi bi-linkedin text-light m-2"></i></a>
+                        <a href="#"><i class="bi bi-instagram text-light m-2"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x text-light m-2"></i></a>
+                    </div>
+                </div>
+                <div class="col col-xl-2 col-lg-3 col-md-4 p-5">
+                    <h5 class="text-light">QUICK LINKS</h5>
+                    <ul class="list-group">
+                        <li class=""><a href="#" class="text-decoration-none">Home</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Skills</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Freelancer</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Projects</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">About</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col col-xl-2 col-lg-3 col-md-4 p-5">
+                    <h5 class="text-light">RESOURCES</h5>
+                    <ul class="list-group">
+                        <li class=""><a href="#" class="text-decoration-none">Learning Paths</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Blog</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Certificates</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Career Guides</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Community</a></li>
+                    </ul>
+                </div>
+                <div class="col col-xl-2 col-lg-2 col-md-4 p-5">
+                    <h5 class="text-light">SUPPORT</h5>
+                    <ul class="list-group ">
+                        <li class=""><a href="#" class="text-decoration-none">Contact Us</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">FAQ</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Privacy Policy</a></li>
+                        <li class=""><a href="#" class="text-decoration-none">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div id="copyrights" class="container-fluid d-flex">
+                <p class="ps-4 d-block mx-auto text-light">@ 2026 Skill<span class="text-primary">Forge</span>. All rights reserved.</p>
+            </div>
+        </div>
+
+    </body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
